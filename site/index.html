@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>x board</title>
+<style>
+  :root { --bg:#0c0c0c; --line:#222; --dim:#8a8a8a; --text:#ececec; --green:#7fd3a0; --red:#e0605a; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:#000; color:var(--text); font:15px/1.4 ui-monospace,"SF Mono",Menlo,monospace; padding:24px; }
+  .board { max-width:1160px; margin:0 auto; background:var(--bg); border:1px solid var(--line); }
+  .hero { display:grid; grid-template-columns:170px 1fr auto; border-bottom:1px solid var(--line);
+          background:linear-gradient(90deg,#1a1713,#0f0f0f 70%); }
+  .hero .pic { position:relative; width:170px; height:170px; }
+  .hero .pic img { width:100%; height:100%; object-fit:cover; display:block; }
+  .hero .pic b { position:absolute; top:8px; left:12px; font-size:48px; color:var(--green); text-shadow:0 2px 6px #000; }
+  .hero .who { padding:26px 32px; }
+  .label { letter-spacing:.25em; font-size:12px; color:var(--dim); text-transform:uppercase; }
+  .hero h1 { font:700 46px/1.1 -apple-system,"Helvetica Neue",sans-serif; margin:10px 0 2px; }
+  .hero .at { color:var(--dim); }
+  .hero .quip { color:var(--green); font-style:italic; margin-top:14px; max-width:520px; }
+  .hero .big { padding:30px 32px; text-align:right; }
+  .hero .big div { font:700 64px/1 -apple-system,"Helvetica Neue",sans-serif; }
+  .hero .big span { color:var(--dim); letter-spacing:.1em; font-size:13px; }
+  .field { padding:22px 28px; border-bottom:1px solid var(--line); }
+  .field .row { display:grid; grid-template-columns:170px 1fr 90px; align-items:center; gap:16px; margin-top:12px; color:var(--dim); }
+  .field .bar { height:18px; background:#151515; display:flex; overflow:hidden; }
+  .field .bar i { display:block; height:100%; }
+  .field .row b { color:var(--text); text-align:right; }
+  table { width:100%; border-collapse:collapse; }
+  th { text-align:right; font-weight:600; color:var(--dim); padding:18px 20px 8px; font-size:13px; text-decoration:underline dotted; }
+  th:nth-child(1), th:nth-child(2), th:nth-child(4) { text-align:left; }
+  td { padding:12px 20px; text-align:right; color:#b8b8b8; }
+  td.rank { text-align:left; font-weight:700; color:var(--text); font-size:18px; white-space:nowrap; }
+  .up { color:var(--green); font-size:12px; margin-left:6px; } .down { color:var(--red); font-size:12px; margin-left:6px; }
+  td.acct { text-align:left; } .acct div { display:flex; align-items:center; gap:14px; }
+  .acct img { width:44px; height:44px; object-fit:cover; }
+  .acct b { color:var(--text); display:block; } .acct small { color:var(--dim); font-size:13px; }
+  td.eng { font-weight:700; color:var(--text); font-size:18px; }
+  td.eng span { display:inline-block; padding:6px 10px; background:linear-gradient(90deg,transparent,#15201a); }
+  td.spark { text-align:left; } .spark div { display:flex; align-items:flex-end; gap:2px; height:30px; }
+  .spark i { width:14px; background:var(--green); min-height:2px; }
+  a { color:inherit; }
+  .foot { padding:14px 20px; color:#555; font-size:12px; border-top:1px solid var(--line); display:flex; justify-content:space-between; }
+  .best { color:var(--dim); font-size:13px; padding:0 20px 14px; }
+  @media (max-width:760px) { .hero { grid-template-columns:110px 1fr; } .hero .pic { width:110px; height:110px; }
+    .hero .big { grid-column:1/-1; text-align:left; } th:nth-child(5), td:nth-child(5), th:nth-child(7), td:nth-child(7) { display:none; } }
+</style>
+</head>
+<body>
+<div class="board" id="board"><div class="foot">loading</div></div>
+<script>
+const COLORS = ["#d2693a","#7340d8","#6468e0","#c28e44","#a3343f","#4a46d6","#e2874f","#7fd3a0"];
+const fmt = n => n >= 1e6 ? (n/1e6).toFixed(1)+"M" : n >= 1e4 ? (n/1e3).toFixed(1)+"K" : n.toLocaleString("en-US");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ago = t => { const m = Math.round((Date.now()/1000 - t)/60); return m < 60 ? m+" min ago" : Math.round(m/60)+" h ago"; };
+
+function quip(lead, next) {
+  if (!next) return "nobody to beat yet";
+  const gap = lead.engagements - next.engagements;
+  if (gap === 0) return "dead even, one like decides it";
+  const x = next.engagements ? (lead.engagements / next.engagements).toFixed(1) : "∞";
+  return `${x}x @${next.handle} this week, ${fmt(gap)} engagements clear. keep up!`;
+}
+
+fetch("board.json?" + Date.now()).then(r => r.json()).then(({updated, rows}) => {
+  const lead = rows[0], rest = rows.slice(1);
+  const restTotal = rest.reduce((s, r) => s + r.engagements, 0);
+  const max = Math.max(lead.engagements, restTotal, 1);
+  const pct = lead.engagements ? Math.round(100 * restTotal / lead.engagements) : 0;
+  const peak = Math.max(1, ...rows.flatMap(r => r.days));
+  const move = m => m > 0 ? `<span class="up">↑${m}</span>` : m < 0 ? `<span class="down">↓${-m}</span>` : "";
+
+  document.getElementById("board").innerHTML = `
+  <div class="hero">
+    <div class="pic"><img src="${esc(lead.avatar)}" alt=""><b>#1</b></div>
+    <div class="who">
+      <div class="label">leading this week</div>
+      <h1>${esc(lead.name)}</h1>
+      <div class="at">@${esc(lead.handle)}</div>
+      <div class="quip">${esc(quip(lead, rest[0]))}</div>
+    </div>
+    <div class="big"><div>${fmt(lead.engagements)}</div><span>total engagements</span></div>
+  </div>
+  <div class="field">
+    <div><span class="label">vs the field</span>&nbsp;&nbsp; ${rest.length === 1 ? "@"+esc(rest[0].handle)+" is" : "the team is"} at ${pct}% of @${esc(lead.handle)}</div>
+    <div class="row"><span>@${esc(lead.handle)}</span><div class="bar"><i style="width:${100*lead.engagements/max}%;background:#47776c"></i></div><b>${fmt(lead.engagements)}</b></div>
+    <div class="row"><span>${rest.length} challenger${rest.length === 1 ? "" : "s"}</span><div class="bar">${rest.map((r, i) =>
+      `<i title="@${esc(r.handle)}" style="width:${100*r.engagements/max}%;background:${COLORS[i % COLORS.length]}"></i>`).join("")}</div><b>${fmt(restTotal)}</b></div>
+  </div>
+  <table>
+    <tr><th>Rank</th><th>Account</th><th>Engagements</th><th>7d</th><th>Impressions</th><th>Posts</th><th>Rate</th></tr>
+    ${rows.map(r => `<tr>
+      <td class="rank">#${r.rank}${move(r.move)}</td>
+      <td class="acct"><div><img src="${esc(r.avatar)}" alt=""><span><b>${esc(r.name)}</b><small><a href="https://x.com/${esc(r.handle)}">@${esc(r.handle)}</a></small></span></div></td>
+      <td class="eng"><span>${r.engagements.toLocaleString("en-US")}</span></td>
+      <td class="spark"><div>${r.days.map(d => `<i style="height:${Math.max(2, 30*d/peak)}px"></i>`).join("")}</div></td>
+      <td>${fmt(r.impressions)}</td><td>${r.posts}</td><td>${r.rate.toFixed(2)}%</td></tr>
+      ${r.best ? `<tr><td></td><td colspan="6" class="best" style="text-align:left">best post · ${r.best.engagements.toLocaleString("en-US")} · <a href="https://x.com/${esc(r.handle)}/status/${r.best.id}">${esc(r.best.text.split("\n")[0].slice(0, 90))}</a></td></tr>` : ""}`).join("")}
+  </table>
+  <div class="foot"><span>engagements = likes + reposts + replies + quotes + bookmarks on posts from the last 7 days</span><span>updated ${ago(updated)}</span></div>`;
+}).catch(() => { document.getElementById("board").innerHTML = '<div class="foot">no data yet</div>'; });
+</script>
+</body>
+</html>
