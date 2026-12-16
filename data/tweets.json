@@ -4,123 +4,189 @@
  },
  "2131241024051974252": {
   "bookmarks": 0,
-  "checked": 1797309134,
+  "checked": 1797383838,
   "handle": "rs545837",
   "likes": 6,
   "quotes": 2,
   "replies": 0,
   "reposts": 0,
   "text": "I still can't quite believe this, but land has now processed 4,952,980 tests, and yesterday alone teams pushed 1,248,957 of them through lan",
-  "views": 1454
+  "views": 1528
  },
  "2132028666100240745": {
   "bookmarks": 22,
-  "checked": 1797309134,
+  "checked": 1797383838,
   "handle": "rs545837",
   "likes": 24,
   "quotes": 1,
   "replies": 2,
   "reposts": 0,
   "text": "we really are setting a trend",
-  "views": 4782
+  "views": 4880
  },
  "2132036043826418112": {
   "bookmarks": 2,
-  "checked": 1797309134,
+  "checked": 1797383838,
   "handle": "Palanikannan_M",
   "likes": 10,
   "quotes": 0,
   "replies": 0,
   "reposts": 1,
   "text": "cost of verification should be so close to zero that your only bottleneck is your own imagination",
-  "views": 624
+  "views": 634
  },
  "2132176631708185013": {
   "bookmarks": 15,
-  "checked": 1797309134,
+  "checked": 1797383838,
   "handle": "Palanikannan_M",
   "likes": 16,
   "quotes": 2,
-  "replies": 1,
+  "replies": 2,
   "reposts": 1,
   "text": "for the last two decades Google and Meta dealt with high build volumes and their own shared cache.\n\nnow everyone is suffering when agents wr",
-  "views": 1782
+  "views": 1854
  },
  "2132364760155074772": {
   "bookmarks": 2,
-  "checked": 1797309134,
+  "checked": 1797383838,
   "handle": "rs545837",
   "likes": 3,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "old traditional testing doesn't make sense\n\nits so easy to forget that you can just have a constant running loop on failed tests",
-  "views": 340
+  "views": 387
  },
  "2132375032311779553": {
   "bookmarks": 0,
-  "checked": 1797309134,
+  "checked": 1797383838,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 1,
   "replies": 0,
   "reposts": 1,
   "text": "only 3 days since my last update and land is already closing in on 8 million tests, sitting at 7,816,298 right now \ud83d\udd25",
-  "views": 488
+  "views": 619
  },
  "2132408329565864383": {
   "bookmarks": 0,
-  "checked": 1797309134,
+  "checked": 1797383838,
   "handle": "rs545837",
-  "likes": 3,
-  "quotes": 0,
+  "likes": 4,
+  "quotes": 1,
   "replies": 0,
   "reposts": 1,
   "text": "",
-  "views": 240
+  "views": 560
  },
  "2132453802930520320": {
-  "bookmarks": 1,
-  "checked": 1797309134,
+  "bookmarks": 2,
+  "checked": 1797383838,
   "handle": "Palanikannan_M",
   "likes": 6,
   "quotes": 0,
   "replies": 0,
   "reposts": 1,
   "text": "$1 gets you 20h 50m of CI on land.\n\n2\u201316 vCPUs. function-level test skipping.\nremote caching. billed by the second.\n\nland skipped 4.4M test ",
-  "views": 406
+  "views": 465
  },
  "2132519160219607397": {
   "bookmarks": 0,
-  "checked": 1797309134,
+  "checked": 1797383838,
   "handle": "rs545837",
-  "likes": 0,
+  "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "if people really wanna taste this, then try out https://useland.dev",
-  "views": 81
+  "views": 157
  },
  "2132532832807571852": {
-  "bookmarks": 0,
-  "checked": 1797309134,
+  "bookmarks": 2,
+  "checked": 1797383838,
   "handle": "rs545837",
-  "likes": 1,
+  "likes": 3,
   "quotes": 1,
-  "replies": 0,
+  "replies": 2,
   "reposts": 0,
   "text": "storing your code on github is so pointless and its gonna get replaced\n\nNo one\u2019s reading code, reviewing the diff, leaving comments, PRs are",
-  "views": 862
+  "views": 1604
  },
  "2132533860265259385": {
   "bookmarks": 0,
-  "checked": 1797309134,
+  "checked": 1797383838,
   "handle": "Palanikannan_M",
-  "likes": 5,
+  "likes": 8,
   "quotes": 0,
   "replies": 0,
   "reposts": 1,
   "text": "GitHub, it\u2019s done bro",
-  "views": 658
+  "views": 1000
+ },
+ "2132779692302422466": {
+  "bookmarks": 0,
+  "checked": 1797383838,
+  "handle": "rs545837",
+  "likes": 1,
+  "quotes": 1,
+  "replies": 1,
+  "reposts": 0,
+  "text": "we are making land server even faster",
+  "views": 469
+ },
+ "2132782151921959128": {
+  "bookmarks": 330,
+  "checked": 1797383838,
+  "handle": "Palanikannan_M",
+  "likes": 304,
+  "quotes": 1,
+  "replies": 2,
+  "reposts": 12,
+  "text": "wtfff?!! this is insane",
+  "views": 32147
+ },
+ "2132798851052687508": {
+  "bookmarks": 0,
+  "checked": 1797383838,
+  "handle": "rs545837",
+  "likes": 1,
+  "quotes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "text": "land land land",
+  "views": 409
+ },
+ "2132805591496339877": {
+  "bookmarks": 1,
+  "checked": 1797383838,
+  "handle": "rs545837",
+  "likes": 2,
+  "quotes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "text": "running a swarm of agents is useless if you can't verify their work as fast as they are writing it.\n\njust simulated 100 agents hitting the s",
+  "views": 220
+ },
+ "2132837079692554491": {
+  "bookmarks": 0,
+  "checked": 1797383838,
+  "handle": "rs545837",
+  "likes": 4,
+  "quotes": 0,
+  "replies": 0,
+  "reposts": 1,
+  "text": "ngl genuinely can't believe it, within just 4 days we lowkey almost doubled our number of tests running(8,962,095) on land. we're so back\"",
+  "views": 237
+ },
+ "2132841695201153047": {
+  "bookmarks": 0,
+  "checked": 1797383838,
+  "handle": "rs545837",
+  "likes": 1,
+  "quotes": 0,
+  "replies": 1,
+  "reposts": 0,
+  "text": ". @Palanikannan_M after some issue pops up on the land server",
+  "views": 257
  }
 }
