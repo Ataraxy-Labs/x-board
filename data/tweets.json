@@ -4,51 +4,51 @@
  },
  "2131241024051974252": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 6,
   "quotes": 2,
   "replies": 0,
   "reposts": 0,
   "text": "I still can't quite believe this, but land has now processed 4,952,980 tests, and yesterday alone teams pushed 1,248,957 of them through lan",
-  "views": 1573
+  "views": 1579
  },
  "2132028666100240745": {
   "bookmarks": 22,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 24,
   "quotes": 1,
   "replies": 2,
   "reposts": 0,
   "text": "we really are setting a trend",
-  "views": 4925
+  "views": 4927
  },
  "2132036043826418112": {
   "bookmarks": 2,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "Palanikannan_M",
   "likes": 10,
   "quotes": 0,
   "replies": 0,
   "reposts": 1,
   "text": "cost of verification should be so close to zero that your only bottleneck is your own imagination",
-  "views": 641
+  "views": 645
  },
  "2132176631708185013": {
   "bookmarks": 15,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "Palanikannan_M",
   "likes": 17,
   "quotes": 2,
   "replies": 2,
   "reposts": 1,
   "text": "for the last two decades Google and Meta dealt with high build volumes and their own shared cache.\n\nnow everyone is suffering when agents wr",
-  "views": 1900
+  "views": 1905
  },
  "2132364760155074772": {
   "bookmarks": 2,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 3,
   "quotes": 0,
@@ -59,40 +59,40 @@
  },
  "2132375032311779553": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 1,
   "replies": 0,
   "reposts": 1,
   "text": "only 3 days since my last update and land is already closing in on 8 million tests, sitting at 7,816,298 right now \ud83d\udd25",
-  "views": 668
+  "views": 670
  },
  "2132408329565864383": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 4,
   "quotes": 1,
   "replies": 0,
   "reposts": 1,
   "text": "",
-  "views": 658
+  "views": 666
  },
  "2132453802930520320": {
   "bookmarks": 2,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "Palanikannan_M",
   "likes": 6,
   "quotes": 0,
   "replies": 0,
   "reposts": 1,
   "text": "$1 gets you 20h 50m of CI on land.\n\n2\u201316 vCPUs. function-level test skipping.\nremote caching. billed by the second.\n\nland skipped 4.4M test ",
-  "views": 500
+  "views": 506
  },
  "2132519160219607397": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
@@ -103,255 +103,288 @@
  },
  "2132532832807571852": {
   "bookmarks": 2,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 3,
   "quotes": 1,
   "replies": 2,
   "reposts": 0,
   "text": "storing your code on github is so pointless and its gonna get replaced\n\nNo one\u2019s reading code, reviewing the diff, leaving comments, PRs are",
-  "views": 1709
+  "views": 1723
  },
  "2132533860265259385": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "Palanikannan_M",
   "likes": 8,
   "quotes": 0,
   "replies": 0,
   "reposts": 1,
   "text": "GitHub, it\u2019s done bro",
-  "views": 1037
+  "views": 1044
  },
  "2132730173841936894": {
   "bookmarks": 529,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 277,
   "quotes": 7,
   "replies": 5,
   "reposts": 8,
   "text": "if by 2027, you are not constantly making stick sequence diagrams of your server architectures and ripping the soul out of that last 1ms wit",
-  "views": 48157
+  "views": 48320
  },
  "2132779692302422466": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 1,
   "replies": 1,
   "reposts": 0,
   "text": "we are making land server even faster",
-  "views": 609
+  "views": 615
  },
  "2132782151921959128": {
   "bookmarks": 430,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "Palanikannan_M",
   "likes": 391,
   "quotes": 1,
   "replies": 2,
   "reposts": 15,
   "text": "wtfff?!! this is insane",
-  "views": 39594
+  "views": 39632
  },
  "2132796958800756968": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 1,
   "replies": 0,
   "reposts": 0,
   "text": "land cli as well, we suck at finding out places where we can cut the time",
-  "views": 355
+  "views": 365
  },
  "2132798851052687508": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "land land land",
-  "views": 449
+  "views": 452
  },
  "2132805591496339877": {
   "bookmarks": 1,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "running a swarm of agents is useless if you can't verify their work as fast as they are writing it.\n\njust simulated 100 agents hitting the s",
-  "views": 301
+  "views": 304
  },
  "2132837079692554491": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 5,
   "quotes": 0,
   "replies": 0,
   "reposts": 1,
   "text": "ngl genuinely can't believe it, within just 4 days we lowkey almost doubled our number of tests running(8,962,095) on land. we're so back\"",
-  "views": 315
+  "views": 322
  },
  "2132841695201153047": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": ". @Palanikannan_M after some issue pops up on the land server",
-  "views": 330
+  "views": 334
  },
  "2133060986190135635": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "there are some games you never get to play until you are all in",
-  "views": 129
+  "views": 134
  },
  "2133096548271890665": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "there's a bunch of stuff that we learned while running land at scale, I'm dying to share it, assuming Palani doesn't end me first \ud83d\udc80",
-  "views": 106
+  "views": 113
  },
  "2133104557517668622": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "recent models are so powerful they can literally do anything by writing code, I am feeling so lucky to be experiencing this moment",
-  "views": 121
+  "views": 129
  },
  "2133128214033928423": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "Palanikannan_M",
   "likes": 4,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "@rs545837 is a slop machine",
-  "views": 235
+  "views": 243
  },
  "2133129371842175480": {
   "bookmarks": 7,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "Palanikannan_M",
   "likes": 7,
   "quotes": 0,
   "replies": 2,
   "reposts": 1,
   "text": "this guy just added 50 different caches to maintain to get this 1ms\n\nhe's ngmi",
-  "views": 820
+  "views": 832
  },
  "2133139642275021134": {
   "bookmarks": 1,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 3,
   "quotes": 0,
   "replies": 0,
   "reposts": 1,
   "text": "Holiday hack\ud83e\udd2f: to save you from all the compute providers\n\nthese are all the things we do now after executing\n- 12,062 CI runs\n~ 10,000,000 ",
-  "views": 378
+  "views": 391
  },
  "2133151499224264938": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "Palanikannan_M",
   "likes": 4,
   "quotes": 1,
   "replies": 1,
   "reposts": 0,
   "text": "skill issue",
-  "views": 438
+  "views": 457
  },
  "2133185378039550160": {
   "bookmarks": 7,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "Palanikannan_M",
   "likes": 5,
   "quotes": 1,
   "replies": 1,
   "reposts": 0,
   "text": "after verifying 2,500 PRs of 50 famous GitHub repos, i am confident that this is the start of verification era\n\nsince make in 1976, every to",
-  "views": 1128
+  "views": 1225
  },
  "2133235830538015161": {
   "bookmarks": 1,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 1,
   "replies": 0,
   "reposts": 0,
   "text": "wtfff?!! this can't be real",
-  "views": 625
+  "views": 737
  },
  "2133241921741144364": {
-  "bookmarks": 0,
-  "checked": 1797501498,
+  "bookmarks": 1,
+  "checked": 1797525546,
   "handle": "Palanikannan_M",
   "likes": 4,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "just beat every CI provider on the planet\n\non worse hardware\n\nyou can just do things",
-  "views": 439
+  "views": 513
  },
  "2133407791897534727": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 1,
   "replies": 0,
   "reposts": 0,
   "text": "I want every person who tries land to get that rare wow feeling of a tool that just gets it, so we are going over every step of onboarding a",
-  "views": 89
+  "views": 145
  },
  "2133469997897003511": {
   "bookmarks": 0,
-  "checked": 1797501498,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 1,
   "text": "we are on the way to get rid of config files forever to maintain your test suites and make it seamless to use it on any repo.",
-  "views": 31
+  "views": 66
  },
  "2133492792399925597": {
-  "bookmarks": 0,
-  "checked": 1797501498,
+  "bookmarks": 1,
+  "checked": 1797525546,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "its better now",
-  "views": 26
+  "views": 143
+ },
+ "2133515373207302578": {
+  "bookmarks": 7,
+  "checked": 1797525546,
+  "handle": "Palanikannan_M",
+  "likes": 5,
+  "quotes": 0,
+  "replies": 2,
+  "reposts": 1,
+  "text": "i'm sick of watching GitHub actions rerun 400 tests my PR never touched.\n\ni replayed 2,500 real PRs across 50 OSS repos by watching what eac",
+  "views": 592
+ },
+ "2133522718138270069": {
+  "bookmarks": 1,
+  "checked": 1797525546,
+  "handle": "Palanikannan_M",
+  "likes": 4,
+  "quotes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "text": "running CI > 1min in 2027 is a skill issue",
+  "views": 239
+ },
+ "2133523842517934339": {
+  "bookmarks": 0,
+  "checked": 1797525546,
+  "handle": "Palanikannan_M",
+  "likes": 0,
+  "quotes": 0,
+  "replies": 3,
+  "reposts": 0,
+  "text": "how do i switch between chrome profiles without going insane????",
+  "views": 156
  }
 }
