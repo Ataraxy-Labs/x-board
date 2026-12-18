@@ -40,6 +40,17 @@ def load(path, default):
     return json.loads(path.read_text()) if path.exists() else default
 
 
+def profile(h):
+    """Name, photo and followers from fxtwitter, or vxtwitter if that fails ({} when both do)."""
+    u = (get(f"https://api.fxtwitter.com/{h}") or {}).get("user") or {}
+    if u.get("avatar_url"):
+        return {"name": u.get("name"), "avatar": u["avatar_url"], "followers": u.get("followers")}
+    v = get(f"https://api.vxtwitter.com/{h}") or {}
+    if v.get("profile_image_url"):
+        return {"name": v.get("name"), "avatar": v["profile_image_url"], "followers": v.get("followers_count")}
+    return {}
+
+
 def main():
     now = time.time()
     tweets = load(TWEETS, {})
@@ -54,7 +65,7 @@ def main():
         for i in ids:
             tweets.setdefault(i, {"handle": h})
         print(f"{h}: {len(ids)} on page, {len(new)} new")
-        profiles[h] = get(f"https://api.vxtwitter.com/{h}") or {}
+        profiles[h] = profile(h)
 
     recent = [i for i in tweets if now - posted_at(i) < WEEK]
 
@@ -70,6 +81,7 @@ def main():
     with ThreadPoolExecutor(8) as pool:
         list(pool.map(refresh, recent))
 
+    before = {r["handle"]: r for r in load(BOARD, {}).get("rows", [])}
     rows = []
     for acct in ACCOUNTS:
         h = acct["handle"]
@@ -81,12 +93,14 @@ def main():
         total = sum(eng(t) for _, t in mine)
         views = sum(t["views"] for _, t in mine)
         best = max(mine, key=lambda x: eng(x[1]), default=None)
+        # a profile source that fails must not blank the photo: keep what the board showed last time
         p = profiles.get(h) or {}
+        was = before.get(h, {})
         rows.append({
             "handle": h,
-            "name": p.get("name") or acct.get("name") or h,
-            "avatar": (p.get("profile_image_url") or "").replace("_normal", "_400x400"),
-            "followers": p.get("followers_count"),
+            "name": p.get("name") or acct.get("name") or was.get("name") or h,
+            "avatar": (p.get("avatar") or "").replace("_normal", "_400x400") or was.get("avatar") or acct.get("avatar", ""),
+            "followers": p.get("followers") if p.get("followers") is not None else was.get("followers"),
             "engagements": total, "impressions": views, "posts": len(mine),
             "rate": round(100 * total / views, 2) if views else 0,
             "days": days[::-1],
