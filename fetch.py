@@ -1,14 +1,15 @@
 """Refresh the board from free public sources; no X API key or login needed.
 
-Each run reads the latest tweet ids from each account's signed-out x.com page,
-remembers every id it has ever seen in data/tweets.json, refreshes the stats of
+Each run reads each account's last week of tweets from fxtwitter's timeline
+(x.com no longer shows tweets to signed-out visitors), remembers every id it has ever seen in data/tweets.json, refreshes the stats of
 the tweets from the last 7 days through api.fxtwitter.com, and writes
 site/board.json for the page.
 """
 
-import json, re, time, urllib.request
+import json, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).parent
 ACCOUNTS = json.loads((ROOT / "accounts.json").read_text())
@@ -19,16 +20,16 @@ WEEK = 7 * 86400
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 
 
-def get(url, as_json=True):
-    for attempt in range(3):
+def get(url, tries=3):
+    for attempt in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             body = urllib.request.urlopen(req, timeout=25).read().decode()
-            return json.loads(body) if as_json else body
+            return json.loads(body)
         except Exception as e:
             err = e
-            time.sleep(2 * (attempt + 1))
-    print(f"  failed {url}: {err}")
+            time.sleep(min(2 * (attempt + 1), 6))
+    print(f"  failed {url[:90]}: {err}", flush=True)
     return None
 
 
@@ -40,15 +41,22 @@ def load(path, default):
     return json.loads(path.read_text()) if path.exists() else default
 
 
-def profile(h):
-    """Name, photo and followers from fxtwitter, or vxtwitter if that fails ({} when both do)."""
-    u = (get(f"https://api.fxtwitter.com/{h}") or {}).get("user") or {}
-    if u.get("avatar_url"):
-        return {"name": u.get("name"), "avatar": u["avatar_url"], "followers": u.get("followers")}
-    v = get(f"https://api.vxtwitter.com/{h}") or {}
-    if v.get("profile_image_url"):
-        return {"name": v.get("name"), "avatar": v["profile_image_url"], "followers": v.get("followers_count")}
-    return {}
+def timeline(h, now):
+    """The account's own tweets from the last week, or None if any page could not be read."""
+    mine, cursor = [], ""
+    for _ in range(15):
+        # this endpoint fails at random, often for minutes, so keep asking until the deadline
+        page = None
+        while not (page and page.get("results")):
+            if time.time() > now + 480:
+                return None
+            page = get(f"https://api.fxtwitter.com/2/profile/{h}/statuses" + (f"?cursor={quote(cursor)}" if cursor else ""), tries=1)
+        own = [t for t in page["results"] if t["author"]["screen_name"].lower() == h.lower()]
+        mine += own
+        cursor = (page.get("cursor") or {}).get("bottom")
+        if not cursor or (own and now - posted_at(own[-1]["id"]) > WEEK):
+            break
+    return mine
 
 
 def main():
@@ -57,15 +65,22 @@ def main():
     history = load(HISTORY, [])
     profiles = {}
 
-    for acct in ACCOUNTS:
-        h = acct["handle"]
-        page = get(f"https://x.com/{h}", as_json=False) or ""
-        ids = set(re.findall(rf"/{h}/status/(\d{{15,20}})", page, re.I))
+    handles = [a["handle"] for a in ACCOUNTS]
+    with ThreadPoolExecutor(4) as pool:
+        found = dict(zip(handles, pool.map(lambda h: timeline(h, now), handles)))
+    # one stale account would make the race unfair, so keep the last good board instead
+    missing = [h for h in handles if not found[h]]
+    if missing:
+        raise SystemExit(f"could not read the timeline of {', '.join(missing)}; board left as it was")
+
+    for h in handles:
+        ids = {t["id"] for t in found[h]}
         new = [i for i in ids if i not in tweets]
         for i in ids:
             tweets.setdefault(i, {"handle": h})
-        print(f"{h}: {len(ids)} on page, {len(new)} new")
-        profiles[h] = profile(h)
+        print(f"{h}: {len(ids)} on timeline, {len(new)} new")
+        a = found[h][0]["author"]
+        profiles[h] = {"name": a.get("name"), "avatar": a.get("avatar_url"), "followers": a.get("followers")}
 
     recent = [i for i in tweets if now - posted_at(i) < WEEK]
 
