@@ -24,7 +24,9 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      # a push publishes the committed board at once; the hourly run fetches
       - run: python3 fetch.py
+        if: github.event_name != 'push'
       - name: save state
         run: |
           git config user.name "x-board"
