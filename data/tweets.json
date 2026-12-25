@@ -610,29 +610,29 @@
  },
  "2133828440948392140": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 4,
   "quotes": 2,
   "replies": 0,
   "reposts": 1,
   "text": "ok, the gun\u2019s loaded and i\u2019m firing it now.\n\nwe just slashed land\u2019s median CI startup time by 42%.\n\n61.8s \u2192 35.7s\n\n26 seconds of staring at ",
-  "views": 614
+  "views": 617
  },
  "2133831238251335690": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 3,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "every millis counts",
-  "views": 258
+  "views": 259
  },
  "2133838751252320287": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
@@ -643,7 +643,7 @@
  },
  "2133851208406434285": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 0,
@@ -654,7 +654,7 @@
  },
  "2133876653650772111": {
   "bookmarks": 9,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 10,
   "quotes": 0,
@@ -665,7 +665,7 @@
  },
  "2133876953832898572": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
@@ -676,62 +676,62 @@
  },
  "2133880758955831323": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 21,
   "quotes": 1,
   "replies": 5,
   "reposts": 0,
   "text": "just got my visa\n\nwill be speaking about weave and code crdts at FOSDEM next year in Belgium folks\n\nlet's catch up",
-  "views": 733
+  "views": 734
  },
  "2133883262036857319": {
   "bookmarks": 5,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 11,
   "quotes": 0,
   "replies": 6,
   "reposts": 1,
   "text": "runnersbench is measuring the wrong thing when it comes to CI\n\nci runners are just making the wrong things cheaper and are stuck at local ma",
-  "views": 1325
+  "views": 1327
  },
  "2133883392093819258": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "https://github.com/Ataraxy-Labs/shipbench",
-  "views": 190
+  "views": 191
  },
  "2133910447464362407": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 3,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "verify once. not 4 times\n\nrun the test ONCE inside microVMs as your agents edit code, reuse that result backed by kernel tracing \n\nmerge to ",
-  "views": 248
+  "views": 249
  },
  "2133910449485980135": {
-  "bookmarks": 0,
-  "checked": 1798155023,
+  "bookmarks": 1,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 3,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "or you can just ask your agent to https://useland.dev, we do all that and more",
-  "views": 108
+  "views": 109
  },
  "2133911364351766718": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
@@ -742,18 +742,18 @@
  },
  "2133966038039724263": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 4,
   "quotes": 1,
   "replies": 0,
   "reposts": 0,
   "text": "how much is too much?\n\nlet us help you land",
-  "views": 324
+  "views": 325
  },
  "2133967746283319445": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
@@ -764,29 +764,29 @@
  },
  "2133972226957603162": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 1,
   "replies": 0,
   "reposts": 0,
   "text": "35.7s -> 24s now",
-  "views": 470
+  "views": 473
  },
  "2133984323187696009": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 6,
   "quotes": 1,
   "replies": 0,
   "reposts": 2,
   "text": "this made my week, land helping users to be delusional",
-  "views": 450
+  "views": 451
  },
  "2133984585876906039": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
@@ -797,29 +797,29 @@
  },
  "2133985420518256858": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 7,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "surrounding yourself with high agency people is the only moat",
-  "views": 205
+  "views": 206
  },
  "2133996512267165945": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 3,
   "quotes": 1,
   "replies": 0,
   "reposts": 1,
   "text": "holy shit. we just crossed 10 MILLION tests processed on land \ud83e\udee1\n\nand we're barely getting started",
-  "views": 282
+  "views": 293
  },
  "2134122485922902112": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
@@ -830,7 +830,7 @@
  },
  "2134127401739436533": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
@@ -841,7 +841,7 @@
  },
  "2134127651401154728": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 1,
@@ -852,7 +852,7 @@
  },
  "2134127733643063572": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
@@ -863,29 +863,29 @@
  },
  "2134134442210013240": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 1,
   "replies": 0,
   "reposts": 0,
   "text": "what happens inside land team these days:\n\n- wake up\n- see the graphs going up\n- get in the conquering mindset\n- shout at each other: you su",
-  "views": 319
+  "views": 320
  },
  "2134148327130513609": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "some crazy updates on the dashboard\n\n- scroll on a roller\n- number of commits on land dashboard, so you don't have to switch to a new window",
-  "views": 243
+  "views": 245
  },
  "2134183008928456808": {
   "bookmarks": 2,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 6,
   "quotes": 0,
@@ -896,750 +896,816 @@
  },
  "2134216073734164989": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 1,
   "text": "well sandboxes is not the way to solve CI, if you wanna see the frontier try out land.",
-  "views": 239
+  "views": 240
  },
  "2134216181523603557": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 9,
   "quotes": 0,
   "replies": 2,
   "reposts": 0,
   "text": "helium cooked",
-  "views": 550
+  "views": 551
  },
  "2134228318497157204": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 3,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "have we just normalised such toxic work culture?",
-  "views": 181
+  "views": 182
  },
  "2134260877083713701": {
   "bookmarks": 2,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 0,
   "replies": 1,
   "reposts": 1,
   "text": "after an insane number of user requests, we're introducing our $1,000/month plan for land.\n\nwe call it Jumbo!\n\n- 1,250,000 compute minutes a",
-  "views": 461
+  "views": 463
  },
  "2134375739265024385": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 2,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "dependency injection, i didn't know your game",
-  "views": 164
+  "views": 165
  },
  "2134518996473163855": {
   "bookmarks": 6,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 3,
   "quotes": 2,
   "replies": 1,
   "reposts": 0,
   "text": "if your mac is also running out of disk space cuz of rust caches, you must have asked claude to clean up your caches more times than you'd l",
-  "views": 1819
+  "views": 1831
  },
  "2134518999941845318": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "manage your rust build caches directly from the terminal.\n\n\u2192 move local caches to remote storage\n\u2192 verify uploads before deleting local copi",
-  "views": 325
+  "views": 328
  },
  "2134519002089316797": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "compile your rust projects remotely with persistent dependency caching.\n\n\u2192 build directly from your working tree\n\u2192 reuse compatible dependen",
-  "views": 98
+  "views": 99
  },
  "2134550647924281620": {
   "bookmarks": 2,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 12,
   "quotes": 1,
   "replies": 3,
   "reposts": 0,
   "text": "Also profiled CLI startup and cache scans in Rust, Zig and C. Rust won both by a hair. \n\nIt's better now\n\n\u2713 Binary size: 1.99 \u2192 1.82 MiB\n\u2713 S",
-  "views": 1346
+  "views": 1350
  },
  "2134586238002950165": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "every millisecond counts",
-  "views": 149
+  "views": 150
  },
  "2134608799256506794": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 1,
   "replies": 0,
   "reposts": 0,
   "text": "24s -> 1.08s now. Have fun!",
-  "views": 526
+  "views": 529
  },
  "2134634255892545853": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 3,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "if you keep playing whack a mole on your 2k+$ mac every other day and not doing something about it\n\nngmi",
-  "views": 383
+  "views": 384
  },
  "2134634476630372771": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 3,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "again and again and again",
-  "views": 232
+  "views": 233
  },
  "2134634856680436160": {
   "bookmarks": 2,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 4,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "fast software is just you giving a shit about it thing",
-  "views": 272
+  "views": 273
  },
  "2134660763642110090": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 3,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "you can't outdo your shitty architecture with any amount of agent swarms",
-  "views": 110
+  "views": 111
  },
  "2134669455909408931": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 6,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "companies selling you a \"software factory\" are a scam\n\nswarms scale slop not craft\nswarms ship diffs not software\nswarms just move fast and ",
-  "views": 346
+  "views": 347
  },
  "2134673672426455056": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 7,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "adding to the controversy on land skipping tests\n\nwe just proved it again with Anthropic's Rattle to machine-check Land's test-skipping logi",
-  "views": 415
+  "views": 417
  },
  "2134883177521189357": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "land land land",
-  "views": 113
+  "views": 114
  },
  "2134912154889556280": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "i killed a container and made its rust binary come back from the dead.\n\nin a completely fresh environment that had never seen a rust compile",
-  "views": 301
+  "views": 303
  },
  "2134932849862255019": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "1,524,400 2-vCPU\n762,200 at 4 vCPU*",
-  "views": 30
+  "views": 31
  },
  "2134997156536971478": {
   "bookmarks": 5,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 11,
   "quotes": 1,
   "replies": 1,
   "reposts": 0,
   "text": "github always blocked us at the scheduling layer.\n\nso we ditched runs-on: because it can\u2019t fan out, and built our own scheduler\n\nwanted a wa",
-  "views": 1099
+  "views": 1103
  },
  "2135035486989365709": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "the amount of hacks you need to do around Github to speed up CI is insane.",
-  "views": 272
+  "views": 274
  },
  "2135090696315122107": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 5,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "ship -> improve verification -> ship -> break shit -> ship -> improve verification -> ship",
-  "views": 215
+  "views": 216
  },
  "2135198957789991401": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "every model update feels like a christmas gift now.",
-  "views": 131
+  "views": 133
  },
  "2135199617612673470": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "great day to conquer",
-  "views": 112
+  "views": 114
  },
  "2135203891797254558": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "what a lovely gift from Anthropic",
-  "views": 188
+  "views": 189
  },
  "2135221266399559890": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "opus 5.6 is not impressing me so far",
-  "views": 100
+  "views": 102
  },
  "2135223075675553806": {
   "bookmarks": 6,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 5,
   "quotes": 2,
   "replies": 0,
   "reposts": 0,
   "text": "before the end of this year, start optimizing all your caches, otherwise you will keep spending more on tokens in 2027\n\nyour prompts, your p",
-  "views": 806
+  "views": 813
  },
  "2135248539752288390": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "we are more user obsessed than ever now, we are working on everything that can make your verification experience the best.",
-  "views": 141
+  "views": 142
  },
  "2135282881404477558": {
   "bookmarks": 2,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 5,
   "quotes": 2,
   "replies": 1,
   "reposts": 0,
   "text": "a malicious dependency can steal your secrets and still exit 0.\n\nwe've been obsessing over supply chain security these days.\n\nso we built ke",
-  "views": 434
+  "views": 437
  },
  "2135284566495838717": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "as more and more users are trusting land everyday, we have started taking serious measures on security, and making it a fundamental part of ",
-  "views": 120
+  "views": 121
  },
  "2135293916585075023": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 1,
   "text": "nobody should lose their flow waiting for a cache to load. we hated that wait as much as you did, so we went after it, and the runner cache ",
-  "views": 210
+  "views": 211
  },
  "2135347512139780141": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "best pattern we are seeing is that once users get the taste using land they never leave it.",
-  "views": 135
+  "views": 136
  },
  "2135351840971899198": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "the machine where the test just failed, with the right files, the right processes and the bug still sitting in memory\n\nWe're going to let yo",
-  "views": 152
+  "views": 153
  },
  "2135352534403600467": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "uniquely positioned to have the best observability out there",
-  "views": 121
+  "views": 122
  },
  "2135353129659236536": {
   "bookmarks": 2,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "wtfff?!!! this is insane",
-  "views": 230
+  "views": 233
  },
  "2135407627307987316": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 5,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "you're building a product and don't have benchmarks to back it up?\n\nngmi",
-  "views": 239
+  "views": 241
  },
  "2135410929764651305": {
   "bookmarks": 4,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 4,
   "quotes": 1,
   "replies": 0,
   "reposts": 0,
   "text": "checking if every version of Git ever released still builds, all 986 of them, each on its own machine\n\n2064 CPU cores, 8000 GB of ram, 253,9",
-  "views": 720
+  "views": 723
  },
  "2135433096967471349": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 5,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "dude how many $$ are you burning on these marketing stunts",
-  "views": 418
+  "views": 420
  },
  "2135563686119080230": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 4,
   "quotes": 1,
   "replies": 2,
   "reposts": 0,
   "text": "the new how it works page is up. Taste some magic that @Palanikannan_M  created.",
-  "views": 954
+  "views": 962
  },
  "2135571027669450883": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "just killed the biggest bottleneck of coding with agents!",
-  "views": 337
+  "views": 339
  },
  "2135626832636743782": {
-  "bookmarks": 483,
-  "checked": 1798155023,
+  "bookmarks": 484,
+  "checked": 1798179177,
   "handle": "rs545837",
-  "likes": 620,
+  "likes": 621,
   "quotes": 7,
   "replies": 31,
   "reposts": 30,
   "text": "We ported our Rust codebase to Blood, found the Rust settings we had been missing, went back to Rust and got ridiculously faster.\n\nWhilst al",
-  "views": 86031
+  "views": 86609
  },
  "2135627023217463596": {
-  "bookmarks": 59,
-  "checked": 1798155023,
+  "bookmarks": 60,
+  "checked": 1798179177,
   "handle": "rs545837",
-  "likes": 34,
+  "likes": 35,
   "quotes": 0,
   "replies": 2,
   "reposts": 2,
   "text": "Rebuilds went from 28 s to under 5 s\n\nCargo turns incremental builds off for release, so every small change recompiles the whole crate.\n\n\u2192 M",
-  "views": 6459
+  "views": 6514
+ },
+ "2135627136006570042": {
+  "bookmarks": 11,
+  "checked": 1798179177,
+  "handle": "rs545837",
+  "likes": 15,
+  "quotes": 0,
+  "replies": 1,
+  "reposts": 0,
+  "text": "Hashing a big folder went from 3.1 s to 0.9 s on a Mac\n\nThe sha2 crate, version 0.10, doesn't use the hashing instructions in Apple chips un",
+  "views": 5062
  },
  "2135627298477060480": {
   "bookmarks": 8,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 10,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "Reading a million events got about 15% faster\n\nRust compares file paths folder by folder, which adds up when you sort a lot of them.\n\n\u2192 Sort",
-  "views": 4220
+  "views": 4247
  },
  "2135627388310692194": {
   "bookmarks": 8,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 12,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "Queueing a job went from 3.89 ms to 0.10 ms\n\nThis one isn't a setting at all. We were starting a git process for every batch of jobs just to",
-  "views": 3629
+  "views": 3652
  },
  "2135636289810772222": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 7,
   "quotes": 0,
   "replies": 2,
   "reposts": 0,
   "text": "you\u2019ll find 50 different font sizes in our landing page\n\nyeah i don\u2019t care",
-  "views": 465
+  "views": 470
  },
  "2135645104874639754": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
-  "likes": 1,
+  "likes": 2,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "still building code and running tests in your local machine?\n\nngmi",
-  "views": 180
+  "views": 183
  },
  "2135648689578512727": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "chat what's happening to him?",
-  "views": 395
+  "views": 397
  },
  "2135661745519972442": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "Palani is cooking hard!",
-  "views": 526
+  "views": 529
  },
  "2135685197559640567": {
-  "bookmarks": 135,
-  "checked": 1798155023,
+  "bookmarks": 140,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
-  "likes": 284,
+  "likes": 290,
   "quotes": 16,
   "replies": 34,
   "reposts": 14,
   "text": "with all the blood lang benchmarks, we smelled the bullshit\n\nyou\u2019re just bad at rust if you think a blood rewrite is going to make things fa",
-  "views": 84983
+  "views": 85764
  },
  "2135698515238216006": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 12,
   "quotes": 0,
   "replies": 2,
   "reposts": 0,
   "text": "bro just rewrote his codebase in blood\n\nto just figure out that he was shit at writing rust code\n\nthings you do instead of just reading the ",
-  "views": 995
+  "views": 1002
  },
  "2135711381743903191": {
   "bookmarks": 18,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 22,
   "quotes": 2,
   "replies": 3,
   "reposts": 1,
   "text": "this whole rewrite to \"blood and back\" did get http://useland.dev's ci runners even more faster\n\n\u2022 Queueing a job: 3.89ms \u2192 0.10ms (39\u00d7)\n\u2022 W",
-  "views": 7187
+  "views": 7297
  },
  "2135714923779080610": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "software is the moat",
-  "views": 342
+  "views": 346
  },
  "2135746754775752940": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "i present to you the \"blood and back\" trick",
-  "views": 277
+  "views": 283
  },
  "2135766990417743908": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "People who are curious how did we achieve the blood rewrite so fast and accurately, its mainly because of magic in https://useland.dev, whic",
-  "views": 174
+  "views": 179
  },
  "2135781652374925704": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 3,
   "quotes": 1,
   "replies": 0,
   "reposts": 0,
   "text": "POV: your agent has a shell in the machine where the tests just failed\n\n16 CPU, 53 GB RAM, $0.000107/second\n\nthe future is here chat!",
-  "views": 510
+  "views": 523
  },
  "2135782015484272663": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "damn boardy likes the posts these days",
-  "views": 236
+  "views": 243
  },
  "2135931110605648348": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 1,
   "replies": 0,
   "reposts": 0,
   "text": "12 MILLION TESTS processed on land",
-  "views": 306
+  "views": 343
  },
  "2135989253985202598": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
-  "likes": 3,
+  "likes": 5,
   "quotes": 0,
   "replies": 1,
-  "reposts": 0,
+  "reposts": 1,
   "text": "the linux kernel was slowing down land's runners, so we found out that if you attach a disk while it's still empty and fill it after, linux ",
-  "views": 240
+  "views": 284
  },
  "2136007307372953780": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "use land",
-  "views": 80
+  "views": 95
  },
  "2136024970375626783": {
   "bookmarks": 2,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
-  "likes": 2,
+  "likes": 3,
   "quotes": 0,
-  "replies": 1,
+  "replies": 2,
   "reposts": 1,
   "text": "12 MILLION?!! \n\nneed to hit 100 by end of year, why aren't you blasting land with claude 2x??",
-  "views": 174
+  "views": 206
  },
  "2136068882595213413": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 1,
   "replies": 0,
   "reposts": 0,
   "text": "we improved on the network latencies like crazy, the amount of hacks going on right now is out of the world",
-  "views": 304
+  "views": 375
  },
  "2136078859183559047": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "its on the crazy fast trajectory now",
-  "views": 262
+  "views": 313
  },
  "2136088120961704387": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
   "likes": 0,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "never run turborepo in your CI! you have no idea how much it fails on edge cases and quietly passes broken stuff\n\nin @opencode's own PRs, co",
-  "views": 152
+  "views": 212
  },
  "2136088126095577366": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "Palanikannan_M",
-  "likes": 0,
+  "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "@thdxr  look what your agents are doing in the name of test skipping.\n\na changelog PR ran 2,032 test files while core edits reused old green",
-  "views": 63
+  "views": 76
  },
  "2136135599736443171": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "the stuff that we cooked here is gonna blow everyone's minds",
-  "views": 25
+  "views": 50
  },
  "2136150650589426079": {
   "bookmarks": 1,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
-  "likes": 4,
+  "likes": 5,
   "quotes": 0,
   "replies": 1,
-  "reposts": 0,
+  "reposts": 1,
   "text": "this is all it takes",
-  "views": 305
+  "views": 458
  },
  "2136153131780366629": {
   "bookmarks": 0,
-  "checked": 1798155023,
+  "checked": 1798179177,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "land is becoming so powerful for testing, i have no idea how people are living with depot and blacksmith bills",
-  "views": 35
+  "views": 81
+ },
+ "2136295853375774972": {
+  "bookmarks": 0,
+  "checked": 1798179177,
+  "handle": "rs545837",
+  "likes": 0,
+  "quotes": 1,
+  "replies": 0,
+  "reposts": 0,
+  "text": "land got faster this week in eleven places we measured, from planning tests 100x quicker to downloads 2.8x quicker, and every one of them is",
+  "views": 97
+ },
+ "2136309009837904312": {
+  "bookmarks": 0,
+  "checked": 1798179177,
+  "handle": "rs545837",
+  "likes": 0,
+  "quotes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "text": "great things coming soon for land to conquer the CI market",
+  "views": 45
+ },
+ "2136320878837399706": {
+  "bookmarks": 0,
+  "checked": 1798179177,
+  "handle": "rs545837",
+  "likes": 1,
+  "quotes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "text": "chat opencode's CI got fixed",
+  "views": 51
+ },
+ "2136330315702604079": {
+  "bookmarks": 0,
+  "checked": 1798179177,
+  "handle": "rs545837",
+  "likes": 0,
+  "quotes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "text": "it takes me 8 days to hit a banger, let's do it faster this time then we can close the chapter of this year",
+  "views": 23
+ },
+ "2136333441029574869": {
+  "bookmarks": 0,
+  "checked": 1798179177,
+  "handle": "rs545837",
+  "likes": 0,
+  "quotes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "text": "you just need to tell your agent \"we can solve this\" and watch your wildest ideas come true",
+  "views": 21
  }
 }

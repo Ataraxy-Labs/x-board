@@ -1,27 +1,27 @@
 {
- "updated": 1798155023,
+ "updated": 1798179177,
  "rows": [
   {
    "handle": "rs545837",
    "name": "Rohan Sharma",
    "avatar": "https://pbs.twimg.com/profile_images/1904952597116813312/2OvOHMBh_200x200.jpg",
    "followers": 1501,
-   "engagements": 1505,
-   "impressions": 119574,
-   "posts": 68,
-   "rate": 1.26,
+   "engagements": 1534,
+   "impressions": 124991,
+   "posts": 66,
+   "rate": 1.23,
    "days": [
-    57,
-    24,
-    35,
-    6,
-    37,
-    1329,
-    17
+    56,
+    30,
+    21,
+    22,
+    29,
+    1354,
+    22
    ],
    "best": {
     "id": "2135626832636743782",
-    "engagements": 1171,
+    "engagements": 1173,
     "text": "We ported our Rust codebase to Blood, found the Rust settings we had been missing, went back to Rust and got ridiculously faster.\n\nWhilst al"
    },
    "rank": 1,
@@ -31,23 +31,23 @@
    "handle": "Palanikannan_M",
    "name": "Palani \u2014 oss/acc",
    "avatar": "https://pbs.twimg.com/profile_images/2017330334552231938/4iRPvkF0_200x200.jpg",
-   "followers": 1514,
-   "engagements": 733,
-   "impressions": 103441,
+   "followers": 1515,
+   "engagements": 749,
+   "impressions": 104492,
    "posts": 34,
-   "rate": 0.71,
+   "rate": 0.72,
    "days": [
-    84,
+    85,
     18,
     33,
     23,
     13,
-    554,
-    8
+    566,
+    11
    ],
    "best": {
     "id": "2135685197559640567",
-    "engagements": 483,
+    "engagements": 494,
     "text": "with all the blood lang benchmarks, we smelled the bullshit\n\nyou\u2019re just bad at rust if you think a blood rewrite is going to make things fa"
    },
    "rank": 2,
