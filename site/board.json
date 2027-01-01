@@ -1,22 +1,22 @@
 {
- "updated": 1798771629,
+ "updated": 1798802053,
  "rows": [
   {
    "handle": "rs545837",
    "name": "Rohan Sharma",
    "avatar": "https://pbs.twimg.com/profile_images/1904952597116813312/2OvOHMBh_200x200.jpg",
-   "followers": 1646,
-   "engagements": 1525,
-   "impressions": 81174,
-   "posts": 67,
-   "rate": 1.88,
+   "followers": 1647,
+   "engagements": 1511,
+   "impressions": 81525,
+   "posts": 65,
+   "rate": 1.85,
    "days": [
-    59,
-    27,
-    61,
-    9,
-    1162,
-    140,
+    26,
+    78,
+    14,
+    5,
+    1225,
+    96,
     67
    ],
    "best": {
@@ -31,19 +31,19 @@
    "handle": "Palanikannan_M",
    "name": "Palani \u2014 oss/acc",
    "avatar": "https://pbs.twimg.com/profile_images/2017330334552231938/4iRPvkF0_200x200.jpg",
-   "followers": 1528,
-   "engagements": 179,
-   "impressions": 8299,
-   "posts": 19,
-   "rate": 2.16,
+   "followers": 1529,
+   "engagements": 171,
+   "impressions": 7862,
+   "posts": 17,
+   "rate": 2.18,
    "days": [
-    107,
+    89,
     0,
     0,
     0,
     0,
-    17,
-    55
+    59,
+    23
    ],
    "best": {
     "id": "2136420623555649676",
