@@ -1,27 +1,27 @@
 {
- "updated": 1798753991,
+ "updated": 1798771629,
  "rows": [
   {
    "handle": "rs545837",
    "name": "Rohan Sharma",
    "avatar": "https://pbs.twimg.com/profile_images/1904952597116813312/2OvOHMBh_200x200.jpg",
-   "followers": 1647,
-   "engagements": 1482,
-   "impressions": 78070,
-   "posts": 64,
-   "rate": 1.9,
+   "followers": 1646,
+   "engagements": 1525,
+   "impressions": 81174,
+   "posts": 67,
+   "rate": 1.88,
    "days": [
     59,
-    20,
-    57,
-    19,
-    1148,
-    134,
-    45
+    27,
+    61,
+    9,
+    1162,
+    140,
+    67
    ],
    "best": {
     "id": "2137875733339123967",
-    "engagements": 1067,
+    "engagements": 1079,
     "text": "Linus is not going to be happy about this one, but I can't stop myself now.\n\nWe wrote a tiny Linux-compatible kernel from scratch in Blood. "
    },
    "rank": 1,
@@ -32,18 +32,18 @@
    "name": "Palani \u2014 oss/acc",
    "avatar": "https://pbs.twimg.com/profile_images/2017330334552231938/4iRPvkF0_200x200.jpg",
    "followers": 1528,
-   "engagements": 159,
-   "impressions": 7783,
+   "engagements": 179,
+   "impressions": 8299,
    "posts": 19,
-   "rate": 2.04,
+   "rate": 2.16,
    "days": [
-    108,
+    107,
     0,
     0,
     0,
     0,
     17,
-    34
+    55
    ],
    "best": {
     "id": "2136420623555649676",
