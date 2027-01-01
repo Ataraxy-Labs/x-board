@@ -1,23 +1,23 @@
 {
- "updated": 1798802053,
+ "updated": 1798829684,
  "rows": [
   {
    "handle": "rs545837",
    "name": "Rohan Sharma",
    "avatar": "https://pbs.twimg.com/profile_images/1904952597116813312/2OvOHMBh_200x200.jpg",
-   "followers": 1647,
-   "engagements": 1511,
-   "impressions": 81525,
+   "followers": 1644,
+   "engagements": 1498,
+   "impressions": 80352,
    "posts": 65,
-   "rate": 1.85,
+   "rate": 1.86,
    "days": [
-    26,
-    78,
-    14,
-    5,
-    1225,
-    96,
-    67
+    21,
+    58,
+    19,
+    1162,
+    138,
+    81,
+    19
    ],
    "best": {
     "id": "2137875733339123967",
@@ -30,25 +30,25 @@
   {
    "handle": "Palanikannan_M",
    "name": "Palani \u2014 oss/acc",
-   "avatar": "https://pbs.twimg.com/profile_images/2017330334552231938/4iRPvkF0_200x200.jpg",
-   "followers": 1529,
-   "engagements": 171,
-   "impressions": 7862,
-   "posts": 17,
-   "rate": 2.18,
+   "avatar": "https://pbs.twimg.com/profile_images/2139071148516401152/NqQvafIA_200x200.jpg",
+   "followers": 1531,
+   "engagements": 89,
+   "impressions": 2936,
+   "posts": 9,
+   "rate": 3.03,
    "days": [
-    89,
     0,
     0,
     0,
     0,
-    59,
-    23
+    17,
+    65,
+    7
    ],
    "best": {
-    "id": "2136420623555649676",
-    "engagements": 45,
-    "text": "i\u2019ve hill climbed to the point where both blood and rust versions of land have the same performance\n\nblood is a lot more verbose, but i love"
+    "id": "2138470088231751878",
+    "engagements": 39,
+    "text": "you were always the bottleneck.\n\nyour agent doesn't sleep, blink or own a keyboard.\nso why the fuck is it running a kernel built for you?\n\na"
    },
    "rank": 2,
    "move": 0

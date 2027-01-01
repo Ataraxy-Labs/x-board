@@ -1883,7 +1883,7 @@
  },
  "2136689872807358900": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
@@ -1894,7 +1894,7 @@
  },
  "2136758533794504964": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
@@ -1905,7 +1905,7 @@
  },
  "2136783903126118762": {
   "bookmarks": 1,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 3,
   "quotes": 0,
@@ -1916,7 +1916,7 @@
  },
  "2136807951038058796": {
   "bookmarks": 1,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
@@ -1927,7 +1927,7 @@
  },
  "2136866887241994458": {
   "bookmarks": 4,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 7,
   "quotes": 1,
@@ -1938,7 +1938,7 @@
  },
  "2137004342599377393": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 0,
@@ -1949,7 +1949,7 @@
  },
  "2137006185706639471": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 3,
   "quotes": 0,
@@ -1959,19 +1959,19 @@
   "views": 260
  },
  "2137020798112321980": {
-  "bookmarks": 0,
-  "checked": 1798802053,
+  "bookmarks": 1,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 1,
   "replies": 0,
   "reposts": 0,
   "text": "we rebuilt our docs search in Blood to see if you could actually feel the difference in searching and scrolling\n\non our real docs you can't,",
-  "views": 1080
+  "views": 1081
  },
  "2137023009387081932": {
   "bookmarks": 5,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 9,
   "quotes": 0,
@@ -1982,18 +1982,18 @@
  },
  "2137117757481341073": {
   "bookmarks": 15,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 18,
   "quotes": 1,
   "replies": 1,
   "reposts": 0,
   "text": "started working on some massive ideas 3am this morning....\n\nwth chat this can't be true right?\n\nif this is, it feels like heaven \n\n\ud83e\udd24\ud83e\udd24\ud83e\udd24\ud83e\udd24\ud83e\udd24\ud83e\udd24\ud83e\udd24\ud83e\udd24\ud83e\udd24",
-  "views": 2840
+  "views": 2841
  },
  "2137136905758421200": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
@@ -2004,7 +2004,7 @@
  },
  "2137377866279219248": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
@@ -2015,7 +2015,7 @@
  },
  "2137378525665755532": {
   "bookmarks": 3,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 7,
   "quotes": 0,
@@ -2026,7 +2026,7 @@
  },
  "2137380587501715678": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
@@ -2037,7 +2037,7 @@
  },
  "2137470801976897558": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 0,
@@ -2048,7 +2048,7 @@
  },
  "2137472809639215548": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
@@ -2059,7 +2059,7 @@
  },
  "2137583455483662392": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 4,
   "quotes": 0,
@@ -2070,62 +2070,62 @@
  },
  "2137875733339123967": {
   "bookmarks": 382,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 567,
   "quotes": 25,
   "replies": 44,
   "reposts": 61,
   "text": "Linus is not going to be happy about this one, but I can't stop myself now.\n\nWe wrote a tiny Linux-compatible kernel from scratch in Blood. ",
-  "views": 44519
+  "views": 44785
  },
  "2137875737155866911": {
   "bookmarks": 13,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 15,
   "quotes": 0,
   "replies": 1,
   "reposts": 1,
   "text": "check it out:\nhttps://bloodykernel.useland.dev/",
-  "views": 3696
+  "views": 3707
  },
  "2137875739429290366": {
   "bookmarks": 20,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 19,
   "quotes": 0,
   "replies": 1,
   "reposts": 1,
   "text": "its Open Source!!!!\nhttps://github.com/Ataraxy-Labs/bloodykernel",
-  "views": 3301
+  "views": 3314
  },
  "2137883015661645961": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 3,
   "quotes": 1,
   "replies": 0,
   "reposts": 1,
   "text": "\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2588\u2588\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2588\u2588\u2500\u2500\u2588\u2588\n\u2500\u2500\u2500\u2500\u2586\u2586\u2500\u2500\u2588\u2588\u2500\u2500\u2588\u2588\n\u2500\u2500\u2500\u2500\u2588\u2588\u2500\u2500\u2588\u2588\u2500\u2500\u2588\u2588\n\u2585\u2585\u2500\u2500\u2588\u2588\u2500\u2500\u2588\u2588\u2500\u2500\u2588\u2588\n\n\u2460 dec 6 \u00b7 1.6M\n\u2461 dec 13 \u00b7 7.5M\n\u2462 dec 20 \u00b7 10.9M\n\u2463 dec 29 \u00b7 13.5M",
-  "views": 457
+  "views": 460
  },
  "2137931366096601209": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 4,
   "quotes": 0,
   "replies": 0,
   "reposts": 1,
   "text": "this is the worst thing in depot that they keep running tests again and again but great thing about land that we run your tests incrementall",
-  "views": 367
+  "views": 368
  },
  "2137945977013366828": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 1,
@@ -2136,7 +2136,7 @@
  },
  "2137974921984913857": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
@@ -2147,7 +2147,7 @@
  },
  "2137977092092653824": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
@@ -2158,508 +2158,541 @@
  },
  "2137987661092847740": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "so Blacksmith rents you a CI machine that is too big, then bills you for an AI session every week to tell you it was too big\n\nand according ",
-  "views": 288
+  "views": 289
  },
  "2138119220714176897": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 13,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "btw this took us about 8342 commits before making it public!\n\nwe were actively building and experimenting it for last one week, since blood ",
-  "views": 2763
+  "views": 2770
  },
  "2138130512602640467": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "everything is moat if you give a shit",
-  "views": 131
+  "views": 132
  },
  "2138137739057119404": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "blood has changed a lot for sure in last one week, it was mostly rust a week back, now it looks completely different",
-  "views": 169
+  "views": 170
  },
  "2138144214991110355": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "https://status.useland.dev\nbtw \ud83d\ude01",
-  "views": 224
+  "views": 225
  },
  "2138144593116008953": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "uhh these tiny little details, but this is how favicon looks like on status page",
-  "views": 170
+  "views": 171
  },
  "2138154588209651990": {
   "bookmarks": 4,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 3,
   "quotes": 1,
   "replies": 0,
   "reposts": 0,
   "text": "can't believe how we started by thinking git from first principles(sem) and researchers from openai and anthropic forked the repository, bas",
-  "views": 553
+  "views": 560
  },
  "2138170667753451718": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "yes it fucking works, i am shocked myself",
-  "views": 248
+  "views": 251
  },
  "2138177087337103661": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 19,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "me and @Palanikannan_M spent about 18472$ worth of tokens! \n\nsharing this so you know we're serious. we burned through all of our 2x holiday",
-  "views": 2035
+  "views": 2041
  },
  "2138181524940034199": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "added a flight recorder to every job on land\n\nsee every CPU burst, the step behind it, and all the time your machine sat there doing nothing",
-  "views": 188
+  "views": 189
  },
  "2138202066925637842": {
   "bookmarks": 2,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 3,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "guys hold the arrow keys on https://bloodykernel.useland.dev, if you haven't tried it, people are having fun",
-  "views": 340
+  "views": 341
  },
  "2138209066837245981": {
   "bookmarks": 1,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 4,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "putting it out here as well, spent close to 18000$ worth of tokens in building this kernel, so we are actively monitoring for any issues, be",
-  "views": 470
+  "views": 473
  },
  "2138217213392023959": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "we were working on this for last few weeks and no better way to end this year than opensourcing this kernel",
-  "views": 157
+  "views": 158
  },
  "2138230878652481773": {
   "bookmarks": 1,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 0,
   "replies": 2,
   "reposts": 0,
   "text": "chat linus will kill me after this!\ndon't show it to him pls",
-  "views": 390
+  "views": 394
  },
  "2138278573064757352": {
   "bookmarks": 2,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "Palanikannan_M",
   "likes": 6,
   "quotes": 0,
   "replies": 2,
   "reposts": 1,
   "text": "i genuinely don't know where people get the confidence to tweet vibe coded opinions like this\n\nselling is great, even greater when you can k",
-  "views": 379
+  "views": 392
  },
  "2138278878905028992": {
   "bookmarks": 1,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "Palanikannan_M",
   "likes": 4,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "https://theseus.dev/blog/incremental-ci-with-land\n\nhere it from one of our customers",
-  "views": 85
+  "views": 94
  },
  "2138307927031312543": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "@dhh @theo crazy 55 stars popped up out of no where in about 7 hours",
-  "views": 507
+  "views": 513
  },
  "2138334810473128323": {
   "bookmarks": 20,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 45,
   "quotes": 2,
   "replies": 5,
   "reposts": 2,
   "text": "Bloody Kernel now runs in your browser and is blazingly fast!!! \ud83e\udd2f\ud83e\udd2f\ud83e\udd2f\ud83e\udd2f, side by side with Linux\n\nIt finishes the same 2,000 tests 1.3x faster ",
-  "views": 2688
+  "views": 2778
  },
  "2138342173791952976": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "ok crossed 14M tests now on https://useland.dev",
-  "views": 131
+  "views": 134
  },
  "2138343526547247325": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "land",
-  "views": 100
+  "views": 102
  },
  "2138351413009039739": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "have you tried infinite scrolling on land, its mind blowing \ud83e\udd2f\ud83e\udd2f\n\ntry it out",
-  "views": 165
+  "views": 167
  },
  "2138465697605063039": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "Palanikannan_M",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "hear *",
-  "views": 34
+  "views": 38
  },
  "2138470088231751878": {
   "bookmarks": 21,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "Palanikannan_M",
   "likes": 15,
   "quotes": 0,
   "replies": 2,
   "reposts": 1,
   "text": "you were always the bottleneck.\n\nyour agent doesn't sleep, blink or own a keyboard.\nso why the fuck is it running a kernel built for you?\n\na",
-  "views": 1184
+  "views": 1205
  },
  "2138473054309380149": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "Palanikannan_M",
   "likes": 2,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "reaching singularity by 2027",
-  "views": 233
+  "views": 236
  },
  "2138474364496744502": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "amazing day to conquer the CI market!",
-  "views": 178
+  "views": 180
  },
  "2138482787175055560": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 7,
   "quotes": 2,
   "replies": 0,
   "reposts": 0,
   "text": "holy moly! bloodykernel already reached 73 stars in a day",
-  "views": 217
+  "views": 286
  },
  "2138516160874508577": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 7,
   "quotes": 0,
   "replies": 0,
   "reposts": 1,
   "text": "haha cloudflare is after us folks!\n\nwe are setting a trend every week now: rust compiler, remote caching, bloodykernel",
-  "views": 496
+  "views": 505
  },
  "2138603372119028138": {
   "bookmarks": 3,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 11,
   "quotes": 2,
   "replies": 2,
   "reposts": 0,
   "text": "started building a TUI in OpenTUI to track GitHub Actions and builds on land, but then we tried a little Blood, saw some absurdly fast speed",
-  "views": 1442
+  "views": 1513
+ },
+ "2138603375730254173": {
+  "bookmarks": 0,
+  "checked": 1798829684,
+  "handle": "rs545837",
+  "likes": 2,
+  "quotes": 0,
+  "replies": 1,
+  "reposts": 0,
+  "text": "you can pick up any panel in land-tui with your mouse and drop it where you want\n\nit remembers your layout the next time you open it, so qui",
+  "views": 163
+ },
+ "2138603377911321024": {
+  "bookmarks": 0,
+  "checked": 1798829684,
+  "handle": "rs545837",
+  "likes": 1,
+  "quotes": 0,
+  "replies": 1,
+  "reposts": 0,
+  "text": "Claude and land-tui running together:",
+  "views": 68
  },
  "2138605165703991767": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "\ud835\ude8c\ud835\ude9e\ud835\ude9b\ud835\ude95 -\ud835\ude8f\ud835\ude9c\ud835\ude82\ud835\ude7b \ud835\ude91\ud835\ude9d\ud835\ude9d\ud835\ude99\ud835\ude9c://\ud835\ude9d\ud835\ude9e\ud835\ude92.\ud835\ude9e\ud835\ude9c\ud835\ude8e\ud835\ude95\ud835\ude8a\ud835\ude97\ud835\ude8d.\ud835\ude8d\ud835\ude8e\ud835\ude9f/\ud835\ude92\ud835\ude97\ud835\ude9c\ud835\ude9d\ud835\ude8a\ud835\ude95\ud835\ude95 | \ud835\ude9c\ud835\ude91\n\nAtleast this can be joyful when github actions always suck",
-  "views": 73
+  "views": 75
  },
  "2138610277763670034": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 1,
   "replies": 0,
   "reposts": 0,
   "text": "if you don't have black and white theme your \ud835\ude9d\ud835\ude9e\ud835\ude92 is always incomplete",
-  "views": 214
+  "views": 232
  },
  "2138613073988751450": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "you can also read more on https://tui.useland.dev",
-  "views": 57
+  "views": 58
  },
  "2138614292429820299": {
   "bookmarks": 6,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
-  "likes": 7,
+  "likes": 8,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "loading a 100000 line log takes about 3ms with blood",
-  "views": 519
+  "views": 536
  },
  "2138616005983449547": {
-  "bookmarks": 8,
-  "checked": 1798802053,
+  "bookmarks": 9,
+  "checked": 1798829684,
   "handle": "Palanikannan_M",
-  "likes": 4,
+  "likes": 6,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "bloodykernel is absolutely unreal. we put our own kernel in there too \ud83e\udd2f it's racing Linux in the same browser tab, and it's...winning?!\n\nhtt",
-  "views": 403
+  "views": 468
  },
  "2138630409365987426": {
   "bookmarks": 1,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "terrible news!!, there's actually one more theme i forgot about\n\nthe cockpit theme!!",
-  "views": 104
+  "views": 112
  },
  "2138648130673664480": {
   "bookmarks": 2,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "Palanikannan_M",
   "likes": 5,
   "quotes": 0,
   "replies": 0,
   "reposts": 1,
   "text": "if by 2027, you are not using light mode in the morning, dark mode at night and the green one when you want people to think you're hacking s",
-  "views": 188
+  "views": 202
  },
  "2138649605768462513": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
-  "likes": 3,
+  "likes": 4,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "this is how you learn \ud835\ude95\ud835\ude8a\ud835\ude97\ud835\ude8d-\ud835\ude9d\ud835\ude9e\ud835\ude92 in 30s",
-  "views": 180
+  "views": 202
  },
  "2138654752699511109": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 3,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "It's amazing to see that users trust us so much that they pay for a plan without even using their trial credits. Thanks a lot for showing th",
-  "views": 200
+  "views": 212
  },
  "2138665966792016332": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 5,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "this is what porting from opentui to blood does to your tui",
-  "views": 136
+  "views": 152
  },
  "2138672570375483398": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 2,
   "quotes": 0,
   "replies": 2,
   "reposts": 0,
   "text": "haha what a trend this language interchange has become since we ported to blood and back\ud83d\ude05, but its actually a great technique when you think",
-  "views": 239
+  "views": 271
  },
  "2138829002441974102": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "Spectacular year to conquer the world!",
-  "views": 67
+  "views": 81
  },
  "2138839556392919056": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 1,
   "reposts": 0,
   "text": "land",
-  "views": 92
+  "views": 119
  },
  "2138839558498455777": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
   "likes": 0,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "there might be way more minute details in the land logo than the features in land \ud83d\ude05",
-  "views": 54
+  "views": 72
  },
  "2138888911749628288": {
   "bookmarks": 6,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
-  "likes": 5,
+  "likes": 6,
   "quotes": 1,
   "replies": 0,
   "reposts": 1,
   "text": "my only memory rule to claude this year:\n\nwhatever you think is gonna take 3 weeks to ship, will take 3 hours at max or even lesser, your pe",
-  "views": 268
+  "views": 358
  },
  "2138889185079783926": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
+  "handle": "Palanikannan_M",
+  "likes": 2,
+  "quotes": 0,
+  "replies": 0,
+  "reposts": 1,
+  "text": "in short, be delusional",
+  "views": 97
+ },
+ "2138905834092712014": {
+  "bookmarks": 2,
+  "checked": 1798829684,
   "handle": "Palanikannan_M",
   "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 1,
-  "text": "in short, be delusional",
-  "views": 78
- },
- "2138905834092712014": {
-  "bookmarks": 1,
-  "checked": 1798802053,
-  "handle": "Palanikannan_M",
-  "likes": 0,
-  "quotes": 0,
-  "replies": 0,
-  "reposts": 0,
   "text": "insane how much money the industry makes by wasting your time and calling it best practice. \n\nyou changed a few lines and paid for 49 steps ",
-  "views": 76
+  "views": 204
  },
  "2138939402273632738": {
   "bookmarks": 0,
-  "checked": 1798802053,
+  "checked": 1798829684,
   "handle": "rs545837",
-  "likes": 0,
+  "likes": 1,
   "quotes": 0,
   "replies": 0,
   "reposts": 0,
   "text": "crazy we crossed 100stars on bloodykernel in last two days, people are finding great usecases and trying it even more",
-  "views": 27
+  "views": 86
+ },
+ "2138971608018784646": {
+  "bookmarks": 0,
+  "checked": 1798829684,
+  "handle": "rs545837",
+  "likes": 3,
+  "quotes": 0,
+  "replies": 0,
+  "reposts": 0,
+  "text": "after beta testing grok 5 in last few hours, am super stoked for 2027, will share new stuff that we have been working at land. \n\nThanks @Spa",
+  "views": 137
  }
 }
