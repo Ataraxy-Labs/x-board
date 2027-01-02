@@ -1,23 +1,23 @@
 {
- "updated": 1798850718,
+ "updated": 1798876028,
  "rows": [
   {
    "handle": "rs545837",
    "name": "Rohan Sharma",
    "avatar": "https://pbs.twimg.com/profile_images/1904952597116813312/2OvOHMBh_200x200.jpg",
-   "followers": 1646,
-   "engagements": 1500,
-   "impressions": 80656,
-   "posts": 65,
+   "followers": 1645,
+   "engagements": 1512,
+   "impressions": 81465,
+   "posts": 67,
    "rate": 1.86,
    "days": [
-    21,
-    58,
-    19,
-    1164,
-    140,
+    44,
+    46,
+    8,
+    1211,
+    111,
     78,
-    20
+    14
    ],
    "best": {
     "id": "2137875733339123967",
@@ -32,23 +32,23 @@
    "name": "Palani \u2014 oss/acc",
    "avatar": "https://pbs.twimg.com/profile_images/2139071148516401152/NqQvafIA_200x200.jpg",
    "followers": 1531,
-   "engagements": 106,
-   "impressions": 3727,
-   "posts": 10,
-   "rate": 2.84,
+   "engagements": 142,
+   "impressions": 5440,
+   "posts": 11,
+   "rate": 2.61,
    "days": [
     0,
     0,
     0,
     0,
-    17,
-    65,
-    24
+    59,
+    27,
+    56
    ],
    "best": {
-    "id": "2138470088231751878",
-    "engagements": 39,
-    "text": "you were always the bottleneck.\n\nyour agent doesn't sleep, blink or own a keyboard.\nso why the fuck is it running a kernel built for you?\n\na"
+    "id": "2138905834092712014",
+    "engagements": 40,
+    "text": "insane how much money the industry makes by wasting your time and calling it best practice. \n\nyou changed a few lines and paid for 49 steps "
    },
    "rank": 2,
    "move": 0
